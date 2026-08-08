@@ -8,7 +8,7 @@ const products = [
     description:
       "The price of 1 liter clay pod.",
     price: "Rs. 160",
-    image: "c:/Users/ADMIN/Downloads/download.jpg",
+    image: "/download.jpg",
     badge: "Best seller",
   },
   {
