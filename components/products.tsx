@@ -6,9 +6,9 @@ const products = [
   {
     name: "Classic Juju Dhau",
     description:
-      "The original royal curd. Thick, creamy, gently sweet and set in a single-serve clay pot.",
-    price: "Rs. 120",
-    image: "/images/product-classic.png",
+      "The price of 1 liter clay pod.",
+    price: "Rs. 160",
+    image: "c:/Users/ADMIN/Downloads/download.jpg",
     badge: "Best seller",
   },
   {
@@ -16,7 +16,7 @@ const products = [
     description:
       "Infused with Kashmiri saffron and topped with slivers of pistachio for a festive touch.",
     price: "Rs. 180",
-    image: "/images/product-saffron.png",
+    image: "c:/Users/ADMIN/Downloads/saffron-pistachio.jpg",
     badge: null,
   },
   {
