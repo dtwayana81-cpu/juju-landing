@@ -1,0 +1,52 @@
+2026-08-08T04:23:55.678874Z  INFO tailwindcss_oxide::scanner: Provided sources:
+2026-08-08T04:23:55.679516Z  INFO tailwindcss_oxide::scanner: Source: PublicSourceEntry { base: "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page", pattern: "**/*", negated: false }
+2026-08-08T04:23:55.680731Z  INFO tailwindcss_oxide::scanner: Optimized sources:
+2026-08-08T04:23:55.680802Z  INFO tailwindcss_oxide::scanner: Source: Auto { base: "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page" }
+2026-08-08T04:23:55.684848Z  INFO discover_sources: tailwindcss_oxide::scanner: enter
+2026-08-08T04:23:55.684997Z  INFO discover_sources:walk_synchronous: tailwindcss_oxide::scanner: enter
+2026-08-08T04:23:55.694167Z  INFO discover_sources:walk_synchronous: tailwindcss_oxide::scanner: exit
+2026-08-08T04:23:55.696537Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page\\next.config.mjs"
+2026-08-08T04:23:55.696537Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page\\next-env.d.ts"
+2026-08-08T04:23:55.696714Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page\\package.json"
+2026-08-08T04:23:55.696984Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page\\public\\placeholder-logo.svg"
+2026-08-08T04:23:55.696984Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page\\pnpm-workspace.yaml"
+2026-08-08T04:23:55.697055Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page\\lib\\utils.ts"
+2026-08-08T04:23:55.697898Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page\\lib\\whatsapp.ts"
+2026-08-08T04:23:55.697958Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page\\public\\placeholder.svg"
+2026-08-08T04:23:55.697995Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page\\components\\site-header.tsx"
+2026-08-08T04:23:55.698183Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page\\postcss.config.mjs"
+2026-08-08T04:23:55.698211Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page\\tsconfig.json"
+2026-08-08T04:23:55.698485Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page\\components\\ui\\button.tsx"
+2026-08-08T04:23:55.698567Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page\\components\\JUJU DHAU.code-workspace"
+2026-08-08T04:23:55.698871Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page\\components\\about.tsx"
+2026-08-08T04:23:55.698881Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page\\app\\page.tsx"
+2026-08-08T04:23:55.699030Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page\\components\\hero.tsx"
+2026-08-08T04:23:55.699105Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page\\public\\icon.svg"
+2026-08-08T04:23:55.699513Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page\\app\\layout.tsx"
+2026-08-08T04:23:55.699785Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page\\components.json"
+2026-08-08T04:23:55.699789Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page\\components\\contact.tsx"
+2026-08-08T04:23:55.699845Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page\\components\\products.tsx"
+2026-08-08T04:23:55.700978Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page\\components\\site-footer.tsx"
+2026-08-08T04:23:55.701352Z  INFO discover_sources: tailwindcss_oxide::scanner: exit
+2026-08-08T04:23:55.701424Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2026-08-08T04:23:55.701772Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2026-08-08T04:23:55.701827Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2026-08-08T04:23:55.702969Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2026-08-08T04:23:55.703019Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2026-08-08T04:23:55.703057Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2026-08-08T04:23:55.703066Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 1 file(s)
+2026-08-08T04:23:55.704658Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading "C:\\Users\\ADMIN\\Downloads\\juju-dhau-landing-page\\app\\globals.css"
+2026-08-08T04:23:55.704756Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2026-08-08T04:23:55.704769Z  INFO extract_candidates:extract_css_variables: tailwindcss_oxide::scanner: enter
+2026-08-08T04:23:55.704783Z  INFO extract_candidates:extract_css_variables:extract: tailwindcss_oxide::scanner: enter
+2026-08-08T04:23:55.705135Z  INFO extract_candidates:extract_css_variables:extract: tailwindcss_oxide::scanner: exit
+2026-08-08T04:23:55.705174Z  INFO extract_candidates:extract_css_variables: tailwindcss_oxide::scanner: exit
+2026-08-08T04:23:55.705385Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2026-08-08T04:23:55.705951Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2026-08-08T04:23:55.705965Z  INFO get_files:discover_sources: tailwindcss_oxide::scanner: enter
+2026-08-08T04:23:55.705971Z  INFO get_files:discover_sources: tailwindcss_oxide::scanner: exit
+2026-08-08T04:23:55.706047Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2026-08-08T04:23:55.706271Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2026-08-08T04:23:55.706281Z  INFO get_globs:discover_sources: tailwindcss_oxide::scanner: enter
+2026-08-08T04:23:55.706286Z  INFO get_globs:discover_sources: tailwindcss_oxide::scanner: exit
+2026-08-08T04:23:55.718981Z  INFO get_globs: tailwindcss_oxide::scanner: exit

@@ -13,12 +13,12 @@ const details = [
   {
     icon: Phone,
     label: "Call us",
-    value: "+977 9861609700",
+    value: "+977 9843499140",
   },
   {
     icon: Mail,
     label: "Email us",
-    value: "dtwayana81@gmail.com",
+    value: "dtwayana81@gmail",
   },
 ]
 
