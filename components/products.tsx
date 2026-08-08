@@ -16,7 +16,7 @@ const products = [
     description:
       "Infused with Kashmiri saffron and topped with slivers of pistachio for a festive touch.",
     price: "Rs. 180",
-    image: "c:/Users/ADMIN/Downloads/saffron-pistachio.jpg",
+    image: "",
     badge: null,
   },
   {
