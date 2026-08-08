@@ -7,7 +7,7 @@ const products = [
     name: "Classic Juju Dhau",
     description:
       "The price of 1 liter clay pod.",
-    price: "Rs. 160",
+    price: "Rs. 260",
     image: "/download.jpg",
     badge: "Best seller",
   },
@@ -16,7 +16,7 @@ const products = [
     description:
       "Infused with Kashmiri saffron and topped with slivers of pistachio for a festive touch.",
     price: "Rs. 180",
-    image: "",
+    image: "/download (1).jpg",
     badge: null,
   },
   {
