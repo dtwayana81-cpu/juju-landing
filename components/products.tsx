@@ -12,11 +12,11 @@ const products = [
     badge: "Best seller",
   },
   {
-    name: "Saffron & Pistachio",
+    name: "Classic Juju Dhau - Half Liter",
     description:
-      "Infused with Kashmiri saffron and topped with slivers of pistachio for a festive touch.",
-    price: "Rs. 180",
-    image: "/download (1).jpg",
+      "The price of half liter container.",
+    price: "Rs. 150",
+    image: "/Gemeni_generateed_image_20230630_174908.png",
     badge: null,
   },
   {
